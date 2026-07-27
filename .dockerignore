@@ -1,0 +1,11 @@
+node_modules
+.git
+.gitignore
+*.md
+.env
+.env.local
+.env.*.local
+babel.config.cjs
+jest.config.cjs
+src/tests
+*.log
